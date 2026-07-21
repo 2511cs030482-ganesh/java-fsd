@@ -1,4 +1,4 @@
-public class CountWords {
+public class Countwords {
     public static void main(String[] args) {
         String sentence = "Java is a programming language";
 
